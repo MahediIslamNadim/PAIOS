@@ -1,0 +1,29 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Node / Web / Desktop (for upcoming monorepo implementation)
+node_modules/
+.next/
+dist/
+build/
+target/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
