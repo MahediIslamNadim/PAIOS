@@ -69,6 +69,13 @@ Start with [00-README.md](./00-README.md) for the full executive introduction, o
 | 23 | Development Rules | [23-Development-Rules.md](./23-Development-Rules.md) |
 | 24 | Future Roadmap | [24-Roadmap.md](./24-Roadmap.md) |
 
+## Contributor & Setup Resources
+
+- **Environment Configuration:** Copy [`.env.example`](./.env.example) to `.env` when setting up local services (PostgreSQL/pgvector, Redis, Ollama, and optional cloud AI fallback).
+- **Contribution Guide:** See [CONTRIBUTING.md](./CONTRIBUTING.md) for branch naming, Conventional Commits, TypeScript strictness, and testing targets.
+- **PR Checklist:** Standardized in [`.github/PULL_REQUEST_TEMPLATE.md`](./.github/PULL_REQUEST_TEMPLATE.md).
+- **Architecture Decision Records (ADRs):** Tracked in [`docs/adr/`](./docs/adr/) (starting with [ADR-0001](./docs/adr/0001-local-first-architecture.md) and [ADR Template](./docs/adr/0000-template.md)).
+
 ## Project Roadmap
 
 - **Phase 1 — Foundation (Current):** Architecture documentation (complete), monorepo setup, Core System & Learning System.
